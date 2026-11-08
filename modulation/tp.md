@@ -15,7 +15,7 @@ Dans cet exercice, nous reproduisons la chaîne de communication avec :
 
 ## Création du signal par l'émetteur
 
-* Créez et affichez le motif $h$ de durée $T=10^{-7}$ s et échantillonné à $10^{9}$ Hz.
+* Créez et affichez la forme d'onde $h$ de durée $d=10^{-7}$ s et échantillonné à $10^{9}$ Hz.
 
 :::{margin}
 Dans la réalité, les signaux qui circulent sur le canal sont analogiques car le canal de communication est physique.
@@ -23,7 +23,7 @@ Comme la chaîne de communications est ici simulée, l'ordinateur traite en fait
 Il est donc nécessaire de fixer une fréquence d'échantillonnage qui n'a aucune interprétation physique.
 :::
 
-* En concaténant plusieurs motifs (par exemple avec `numpy.concatenate`),
+* En concaténant plusieurs formes d'onde (par exemple avec `numpy.concatenate`),
   créez le signal correspondant à la séquence binaire $1\ 0\ 1\ 1$.
   Pensez à définir un nouveau vecteur de temps pour afficher ce signal.
 
@@ -59,5 +59,5 @@ un filtre adapté est utilisé pour retrouver la séquence binaire à partir du 
 
 * Appliquez le filtre adapté sur le signal {download}`data/manchester.csv`
   pour décoder la séquence binaire correspondante
-  (la durée $T$ du motif et la fréquence d'échantillonnage restant les mêmes que dans les questions précédentes),
-  sachant que la norme ASCII a été utilisée.
+  (la durée $d$ de la forme d'onde et la fréquence d'échantillonnage restant les mêmes que dans les questions précédentes),
+  sachant que la norme ASCII (7 bits) a été utilisée.
